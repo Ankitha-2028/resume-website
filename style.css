@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #174a7e;
+    text-align: center;
+}
+
+h2 {
+    color: #2874a6;
+    border-bottom: 2px solid #2874a6;
+    padding-bottom: 5px;
+}
+
+p, li {
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    color: #174a7e;
+    font-weight: bold;
+    text-decoration: none;
+}
